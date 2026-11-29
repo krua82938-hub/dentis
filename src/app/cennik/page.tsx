@@ -240,16 +240,11 @@ export default function CennikPage() {
     <main className="min-h-screen bg-[#F8F9FA] text-[#1A252F]">
 
 
-      {/* HERO */}
-      <section className="bg-[#1A252F] px-6 py-28 md:px-12 md:py-24">
-        <div className="mx-auto max-w-6xl">
-
-
-        </div>
-      </section>
+         {/* HERO */}
+      <section className="h-35 bg-[#1A252F] md:h-38" aria-hidden="true" />
 
       {/* CENNIK */}
-      <section className="px-6 py-20 md:px-12 md:py-28">
+      <section className="px-6 pt-6 pb-20 md:px-12 md:pt-8 md:pb-28">
         <div className="mx-auto max-w-6xl">
 
           {/* INTRO */}

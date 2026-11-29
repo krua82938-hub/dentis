@@ -19,7 +19,7 @@ export default function Navbar() {
   ];
 
   const mainLinks = [
-    { name: 'O Firmie', href: '/o-firmie' },
+{ name: 'O Firmie', href: '/wspolpracab2b#zespol' },
     { name: 'Cennik', href: '/cennik' },
     { name: 'Galeria', href: '/galeria' },
     { name: 'Kontakt', href: '/kontakt' },
@@ -180,7 +180,7 @@ export default function Navbar() {
 
           {/* O Firmie */}
           <Link
-            href="/o-firmie"
+            href="/wspolpracab2b"
             onClick={() => setMobileOpen(false)}
             className="block py-4 border-b border-white/10 text-[10px] tracking-[0.25em] uppercase text-white/80 hover:text-white"
           >
@@ -245,7 +245,7 @@ export default function Navbar() {
 
           {/* Współpraca B2B */}
           <Link
-            href="/work.html"
+            href="/wspolpracab2b"
             onClick={() => setMobileOpen(false)}
             className="mt-6 flex items-center justify-center bg-white text-[#1A252F] py-4 text-[10px] tracking-[0.2em] uppercase font-bold hover:bg-blue-700 hover:text-white transition"
           >

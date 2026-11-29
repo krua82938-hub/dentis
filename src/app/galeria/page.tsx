@@ -44,22 +44,22 @@ export default function GaleriaPage() {
   return (
     <main className="min-h-screen bg-[#F8F9FA] text-[#1A252F]">
 
-      {/* HERO */}
-      <section className="bg-[#1A252F] px-6 py-32 md:px-12 md:py-40">
-        <div className="mx-auto max-w-6xl">
-          <p className="mb-5 text-[10px] font-medium uppercase tracking-[0.35em] text-white/50">
-            Dental Centrum · Gdańsk
-          </p>
+   {/* HERO */}
+<section className="min-h-30 bg-[#1A252F] px-6 md:px-12 md:py-40">
+  <div className="mx-auto hidden max-w-6xl md:block">
+    <p className="mb-5 text-[10px] font-medium uppercase tracking-[0.35em] text-white/50">
+      Dental Centrum · Gdańsk
+    </p>
 
-          <h1 className="font-serif text-5xl font-light tracking-tight text-white md:text-7xl">
-            Galeria
-          </h1>
+    <h1 className="font-serif text-5xl font-light tracking-tight text-white md:text-7xl">
+      Galeria
+    </h1>
 
-          <p className="mt-6 max-w-2xl text-sm leading-7 text-white/60 md:text-base">
-            Zobacz nasze gabinety, wnętrza oraz przestrzeń Dental Centrum.
-          </p>
-        </div>
-      </section>
+    <p className="mt-6 max-w-2xl text-sm leading-7 text-white/60 md:text-base">
+      Zobacz nasze gabinety, wnętrza oraz przestrzeń Dental Centrum.
+    </p>
+  </div>
+</section>
 
       {/* GALERIA */}
       <section className="px-6 py-20 md:px-12 md:py-28">

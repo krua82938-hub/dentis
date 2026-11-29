@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 export default function ProfilaktykaPage() {
   return (
-    <main className="min-h-screen bg-[#F8F9FA] text-[#1A252F]">
+<main className="-mt-[80px] md:-mt-[40px] min-h-screen bg-[#F8F9FA] text-[#1A252F]">
 
       {/* HERO */}
       <section className="bg-[#1A252F] px-6 py-28 md:px-12 md:py-24">
@@ -14,7 +14,7 @@ export default function ProfilaktykaPage() {
       </section>
 
       {/* WSTĘP */}
-      <section className="px-6 py-20 md:px-12 md:py-28">
+<section className="px-6 pt-8 pb-20 md:px-12 md:pt-12 md:pb-28">
         <div className="mx-auto max-w-6xl">
 
           <div className="grid gap-12 lg:grid-cols-2 lg:items-start">

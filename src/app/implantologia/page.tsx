@@ -3,8 +3,7 @@ import Link from 'next/link';
 
 export default function ImplantologiaPage() {
   return (
-    <main className="min-h-screen bg-[#F8F9FA] text-[#1A252F]">
-
+<main className="-mt-[80px] md:-mt-[40px] min-h-screen bg-[#F8F9FA] text-[#1A252F]">
         {/* HERO */}
       <section className="bg-[#1A252F] px-6 py-28 md:px-12 md:py-24">
         <div className="mx-auto max-w-6xl">

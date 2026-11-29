@@ -1044,9 +1044,9 @@
     width: calc(100% - 40px);
   }
 
-  .hero {
-    padding: 60px 0 25px;
-  }
+.hero {
+  padding: 120px 0 25px;
+}
 
   .heroInner {
     width: calc(100% - 40px);

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
+
+import { CookieConsentProvider } from "../components/CookieConsent";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
@@ -34,9 +36,11 @@ export default function RootLayout({
         suppressHydrationWarning={true}
         className={`${inter.variable} ${playfair.variable} font-sans antialiased bg-[#F8F9FA] text-[#1A252F]`}
       >
-        <Navbar />
-        {children}
-        <Footer />
+        <CookieConsentProvider>
+          <Navbar />
+          {children}
+          <Footer />
+        </CookieConsentProvider>
       </body>
     </html>
   );

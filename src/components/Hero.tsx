@@ -145,7 +145,7 @@ export default function Hero() {
               <Phone size={18} />
 
               <span className="text-lg font-medium tracking-wide">
-                +48 572 512 543
+                +48 883 000 830
               </span>
             </a>
 

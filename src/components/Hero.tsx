@@ -139,7 +139,7 @@ export default function Hero() {
             </p>
 
             <a
-              href="tel:+48572512543"
+              href="tel:+48883 000 830"
               className="inline-flex items-center justify-center gap-3 w-full bg-blue-700 hover:bg-blue-800 text-white px-6 py-4 transition-colors"
             >
               <Phone size={18} />

@@ -90,6 +90,7 @@ export default function Contact() {
                   <label htmlFor="contact-name" className={labelClass}>
                     Imię i nazwisko
                   </label>
+
                   <input
                     id="contact-name"
                     name="name"
@@ -106,6 +107,7 @@ export default function Contact() {
                   <label htmlFor="contact-phone" className={labelClass}>
                     Numer telefonu
                   </label>
+
                   <input
                     id="contact-phone"
                     name="phone"
@@ -123,6 +125,7 @@ export default function Contact() {
                 <label htmlFor="contact-email" className={labelClass}>
                   Adres e-mail
                 </label>
+
                 <input
                   id="contact-email"
                   name="email"
@@ -139,6 +142,7 @@ export default function Contact() {
                 <label htmlFor="contact-service" className={labelClass}>
                   Wybierz usługę
                 </label>
+
                 <select
                   id="contact-service"
                   name="service"
@@ -149,8 +153,13 @@ export default function Contact() {
                   <option value="" disabled className="bg-[#1A252F]">
                     Wybierz usługę
                   </option>
+
                   {services.map((service) => (
-                    <option key={service} value={service} className="bg-[#1A252F]">
+                    <option
+                      key={service}
+                      value={service}
+                      className="bg-[#1A252F]"
+                    >
                       {service}
                     </option>
                   ))}
@@ -161,6 +170,7 @@ export default function Contact() {
                 <label htmlFor="contact-message" className={labelClass}>
                   Wiadomość
                 </label>
+
                 <textarea
                   id="contact-message"
                   name="message"
@@ -169,6 +179,47 @@ export default function Contact() {
                   placeholder="Napisz, w czym możemy Ci pomóc..."
                   className={`${fieldClass} resize-none`}
                 />
+              </div>
+
+              {/* Akceptacja regulaminu */}
+              <div className="space-y-2">
+                <div className="flex items-start gap-3">
+                  <input
+                    id="contact-terms"
+                    name="termsAccepted"
+                    type="checkbox"
+                    value="yes"
+                    required
+                    className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer appearance-auto accent-blue-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  />
+
+                  <div className="text-sm leading-6 text-white">
+                    <label htmlFor="contact-terms" className="cursor-pointer">
+                      Akceptuję regulamin formularzy (wymagane).
+                    </label>{' '}
+                    <a
+                      href="/regulamin-formularzy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-blue-300 underline underline-offset-4 hover:text-white"
+                    >
+                      Przeczytaj regulamin
+                    </a>
+                  </div>
+                </div>
+
+                <p className="pl-8 text-xs leading-5 text-slate-300">
+                  Dental Centrum wykorzysta podane dane, aby odpowiedzieć na
+                  Twoje zapytanie. Szczegóły znajdziesz w{' '}
+                  <a
+                    href="/polityka-prywatnosci"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-300 underline underline-offset-4 hover:text-white"
+                  >
+                    Polityce prywatności i cookies
+                  </a>.
+                </p>
               </div>
 
               <button
@@ -181,11 +232,6 @@ export default function Contact() {
 
               <p role="status" className="text-sm text-white empty:hidden">
                 {feedback}
-              </p>
-
-              <p className="text-[10px] text-slate-500 leading-relaxed">
-                Wysyłając formularz, wyrażasz zgodę na kontakt w celu
-                odpowiedzi na przesłane zapytanie.
               </p>
             </form>
           </div>

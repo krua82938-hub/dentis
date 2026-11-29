@@ -9,6 +9,7 @@ import {
   MapPin,
   Phone,
 } from "lucide-react";
+import { GoogleMapConsent } from "@/components/CookieConsent";
 
 const inputClass =
   "peer w-full border-0 border-b border-slate-200 bg-transparent px-0 pb-3 pt-4 text-sm outline-none transition focus:border-[#17232D]";
@@ -326,17 +327,49 @@ export default function KontaktPage() {
                     </label>
                   </div>
 
-                  <label className="flex cursor-pointer items-start gap-3">
-                    <input
-                      type="checkbox"
-                      required
-                      className="mt-1 h-4 w-4 accent-[#17232D]"
-                    />
-                    <span className="text-[11px] leading-5 text-slate-400">
-                      Wyrażam zgodę na kontakt w celu odpowiedzi na moje
-                      zapytanie.
-                    </span>
-                  </label>
+                  {/* Akceptacja regulaminu formularzy */}
+                  <div className="space-y-2">
+                    <div className="flex items-start gap-3">
+                      <input
+                        id="kontakt-terms"
+                        name="termsAccepted"
+                        type="checkbox"
+                        value="yes"
+                        required
+                        className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer appearance-auto accent-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                      />
+
+                      <div className="text-sm leading-6 text-slate-700">
+                        <label
+                          htmlFor="kontakt-terms"
+                          className="cursor-pointer"
+                        >
+                          Akceptuję regulamin formularzy (wymagane).
+                        </label>{" "}
+                        <a
+                          href="/regulamin-formularzy"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-medium text-blue-700 underline underline-offset-4 hover:text-blue-900"
+                        >
+                          Przeczytaj regulamin
+                        </a>
+                      </div>
+                    </div>
+
+                    <p className="pl-8 text-xs leading-5 text-slate-600">
+                      Dental Centrum wykorzysta podane dane, aby odpowiedzieć
+                      na Twoje zapytanie. Szczegóły znajdziesz w{" "}
+                      <a
+                        href="/polityka-prywatnosci"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-blue-700 underline underline-offset-4 hover:text-blue-900"
+                      >
+                        Polityce prywatności i cookies
+                      </a>.
+                    </p>
+                  </div>
 
                   {error && (
                     <p role="alert" className="text-sm text-red-700">
@@ -367,16 +400,18 @@ export default function KontaktPage() {
       <section className="px-6 pb-20 md:px-12 md:pb-28">
         <div className="mx-auto max-w-7xl">
           <div className="overflow-hidden bg-white shadow-[0_20px_70px_rgba(20,30,40,0.06)]">
-            <iframe
-              src="https://www.google.com/maps?q=Klinika%20Stomatologiczna%20Dental%20Centrum%2C%20In%C5%BCynierska%2019%2C%2080-298%20Gda%C5%84sk&output=embed"
-              width="100%"
-              height="450"
-              style={{ border: 0 }}
-              loading="lazy"
-              allowFullScreen
-              referrerPolicy="no-referrer-when-downgrade"
-              title="Dental Centrum - mapa dojazdu"
-            />
+            <GoogleMapConsent>
+              <iframe
+                src="https://www.google.com/maps?q=Klinika%20Stomatologiczna%20Dental%20Centrum%2C%20In%C5%BCynierska%2019%2C%2080-298%20Gda%C5%84sk&output=embed"
+                width="100%"
+                height="450"
+                style={{ border: 0 }}
+                loading="lazy"
+                allowFullScreen
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Dental Centrum - mapa dojazdu"
+              />
+            </GoogleMapConsent>
           </div>
         </div>
       </section>

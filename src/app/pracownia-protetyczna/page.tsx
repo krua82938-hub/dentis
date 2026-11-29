@@ -438,7 +438,7 @@ export default function PracowniaProtetycznaPage() {
                 </a>
 
                 <a
-                  href="mailto:kontakt@dentalcentrum.net"
+                  href="/kontakt#formularz-kontaktowy"
                   className="inline-flex border border-[#1A252F] px-8 py-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#1A252F] transition hover:bg-[#1A252F] hover:text-white"
                 >
                   Napisz wiadomość
@@ -485,7 +485,7 @@ export default function PracowniaProtetycznaPage() {
           </p>
 
           <a
-            href="tel:+484132857114"
+           href="/wspolpracab2b#zespol"
             className="mt-8 inline-flex bg-white px-8 py-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#1A252F] transition hover:bg-blue-700 hover:text-white"
           >
             Skontaktuj się z pracownią

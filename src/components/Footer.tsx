@@ -99,7 +99,7 @@ export default function Footer() {
 
               {/* Współpraca B2B */}
               <a
-                href="/work.html"
+                href="/wspolpracab2b"
                 className="inline-flex items-center gap-2 text-[10px] tracking-[0.2em] uppercase font-bold text-black hover:text-blue-700 transition"
               >
                 <span>Współpraca B2B</span>

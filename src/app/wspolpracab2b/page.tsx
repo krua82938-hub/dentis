@@ -268,9 +268,9 @@ export default function WspolpracaB2BPage() {
             </p>
           </div>
 
-          {/* KARTY ZESPOŁU */}
+{/* KARTY ZESPOŁU */}
+<div id="zespol" className="grid grid-cols-1 gap-8 lg:grid-cols-2">
 
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
 
             {/* RAFAŁ RACHUBKA */}
 

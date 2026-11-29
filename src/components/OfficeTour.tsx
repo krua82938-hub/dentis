@@ -2,7 +2,7 @@ import SmileSlider from './SmileSlider';
 
 export default function OfficeTour() {
   return (
-    <section className="bg-white py-24 overflow-hidden border-b border-slate-100">
+ <section className="hidden lg:block bg-white py-24 overflow-hidden border-b border-slate-100">
       <div className="container mx-auto px-6 lg:px-20">
         <div className="flex flex-col lg:flex-row items-center gap-16">
 
